@@ -1,0 +1,15 @@
+export const CLIENT_ROUTES = {
+  MAIN: '/',
+  SEARCH: '/search', 
+  PROPERTY_ID: '/property/:id',
+  AUTH: '/auth',
+  PROFILE: '/profile',
+  FAVORITES: '/favorites',
+  MY_REVIEWS: '/my-reviews',
+  BOOKINGS: '/bookings',
+  WRITE_REVIEW: '/write-review/:bookingId',
+  PROPERTY_DETAILS: '/property/:id',
+  NOTIFICATIONS: '/notifications',
+  CHAT: '/chat',
+  CREATE_PROPERTY: '/create-property',
+}
